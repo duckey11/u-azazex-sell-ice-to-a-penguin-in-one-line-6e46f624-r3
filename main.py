@@ -12,7 +12,7 @@ import os
 LINE = (
     "Two months on your feet, one egg, nowhere to sit. "
     "This cube is Antarctica's only chair, and when your "
-    "shift ends it melts into your cold drink."
+    "shift ends it melts into your victory drink."
 )
 
 OUT_DIR = "/output"
